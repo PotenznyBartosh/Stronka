@@ -1,0 +1,529 @@
+/* Reset i baza */
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  min-width: 100%;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100vw;
+  min-height: 100vh;
+}
+
+
+/* === EKRAN GŁÓWNY (WELCOME) === */
+
+.welcome-screen {
+  position: relative;
+  width: 1920px;
+  height: 1080px;
+  background: #ffffff;
+  overflow: hidden;
+}
+
+/* tło */
+.background-blob {
+  position: absolute;
+  left: -106px;
+  top: 0;
+  width: 2133px;
+  height: 1200px;
+  background: url(calamitytheme.png);
+}
+
+/* lewy panel */
+.sidebar {
+  position: absolute;
+  left: -1px;
+  top: 0;
+  width: 424px;
+  height: 1200px;
+  background: #00000099;
+}
+
+/* przyciski w lewym panelu */
+.sidebar-button {
+  position: absolute;
+  width: 298px;
+  height: 93px;
+  background: #cc1c1c99;
+}
+
+.sidebar-button--pre-hardmode {
+  left: 62px;
+  top: 200px;
+}
+
+.sidebar-button--hardmode {
+  left: 62px;
+  top: 400px;
+}
+
+.sidebar-button--post-moonlord {
+  left: 62px;
+  top: 600px;
+}
+
+.sidebar-button--damage-calc {
+  left: 62px;
+  top: 798px;
+}
+
+/* tytuł */
+.main-title {
+  position: absolute;
+  left: 454px;
+  top: 83px;
+  width: 1013px;
+  color: #fff;
+  font-family: "sourcesanspro";
+  font-size: 100px;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+/* opis */
+.main-description {
+  position: absolute;
+  left: 585px;
+  top: 302px;
+  width: 981px;
+  color: #fff;
+  font-family: "sourcesanspro";
+  font-size: 40px;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+/* teksty w menu */
+.menu-item {
+  position: absolute;
+  color: #fff;
+  font-family: "sourcesanspro";
+  font-size: 30px;
+  text-transform: uppercase;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.menu-item--pre-hardmode {
+  left: 61px;
+  top: 229px;
+  width: 296px;
+  height: 55px;
+}
+
+.menu-item--hardmode {
+  left: 99px;
+  top: 428px;
+  width: 225px;
+  height: 63px;
+}
+
+.menu-item--post-moonlord {
+  left: 92px;
+  top: 628px;
+  width: 230px;
+  height: 63px;
+}
+
+/* przycisk kalkulatora */
+.damage-calc-button {
+  position: absolute;
+  left: 66px;
+  top: 803px;
+  width: 294px;
+  height: 88px;
+  border: none;
+  background: transparent;
+  color: #fff;
+  font-family: "sourcesanspro";
+  font-size: 36px;
+  text-transform: capitalize;
+  cursor: pointer;
+}
+
+
+/* === EKRAN KALKULATORA OBRAŻEŃ === */
+
+.damage-calc-screen {
+  position: relative;
+  width: 1920px;
+  height: 1080px;
+  background: #FFFFFFFF;
+  overflow: hidden;
+  z-index: 0;
+}
+
+/* tło kalkulatora – to samo co na welcome */
+.damage-calc-background {
+  position: absolute;
+  left: -106px;
+  top: 0px;
+  width: 2133px;
+  height: 1200px;
+  background-image: url(calamitytheme.png);
+}
+
+/* przycisk powrotu do main site */
+.main-site-button-bg {
+  position: absolute;
+  left: 1572px;
+  top: 199px;
+  width: 298px;
+  height: 93px;
+  background: #cc1c1c99;
+}
+
+.main-site-button {
+  position: absolute;
+  left: 1604px;
+  top: 104px;
+  width: 290px;
+  height: 46px;
+}
+
+.main-site-button .root-0 {
+  display: flex;
+  white-space: break-spaces;
+  align-items: flex-start;
+}
+
+.main-site-button .root-0-paragraph-set-0 {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: inherit;
+  min-width: 100%;
+  margin-right: 1px;
+  vertical-align: top;
+}
+
+.main-site-button .root-0-paragraph-set-0-paragraph-0 {
+  font-size: 0;
+  line-height: 1.2;
+  margin: 0;
+  text-align: left;
+}
+
+.main-site-button .root-0-paragraph-set-0-paragraph-0-text-0 {
+  color: rgba(255, 255, 255, 1);
+  text-transform: none;
+  line-break: auto;
+  overflow-wrap: initial;
+  white-space: break-spaces;
+  font-size: 48px;
+  text-rendering: geometricPrecision;
+  caret-color: rgba(255, 255, 255, 1);
+  text-decoration: none;
+  letter-spacing: 0px;
+  font-family: "sourcesanspro";
+  font-style: normal;
+  font-weight: 400;
+}
+
+/* tytuł kalkulatora */
+.damage-calc-title {
+  position: absolute;
+  left: 454px;
+  top: 83px;
+  width: 1377px;
+  height: 184px;
+}
+
+.damage-calc-title .root-0 {
+  display: flex;
+  white-space: break-spaces;
+  align-items: flex-start;
+}
+
+.damage-calc-title .root-0-paragraph-set-0 {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: inherit;
+  min-width: 100%;
+  margin-right: 1px;
+  vertical-align: top;
+}
+
+.damage-calc-title .root-0-paragraph-set-0-paragraph-0 {
+  font-size: 0;
+  line-height: 1.2;
+  margin: 0;
+  text-align: left;
+}
+
+.damage-calc-title .root-0-paragraph-set-0-paragraph-0-text-0 {
+  color: rgba(255, 255, 255, 1);
+  text-transform: uppercase;
+  line-break: auto;
+  overflow-wrap: initial;
+  white-space: break-spaces;
+  font-size: 100px;
+  text-rendering: geometricPrecision;
+  caret-color: rgba(255, 255, 255, 1);
+  text-decoration: none;
+  letter-spacing: 0px;
+  font-family: "sourcesanspro";
+  font-style: normal;
+  font-weight: 400;
+}
+
+/* lewy panel na ekranie kalkulatora */
+.calc-sidebar-bg {
+  position: absolute;
+  left: -1px;
+  top: 0px;
+  width: 424px;
+  height: 1200px;
+  background: #00000099;
+}
+
+.calc-sidebar-button {
+  position: absolute;
+  width: 298px;
+  height: 93px;
+  background: #cc1c1c99;
+}
+
+.calc-sidebar-button--pre-hardmode {
+  left: 62px;
+  top: 200px;
+}
+
+.calc-sidebar-button--hardmode {
+  left: 62px;
+  top: 400px;
+}
+
+.calc-sidebar-button--post-moonlord {
+  left: 62px;
+  top: 600px;
+}
+
+/* teksty w calc sidebar */
+.calc-sidebar-item {
+  position: absolute;
+  color: rgba(255, 255, 255, 1);
+  text-transform: uppercase;
+  line-break: auto;
+  overflow-wrap: initial;
+  white-space: break-spaces;
+  font-size: 30px;
+  text-rendering: geometricPrecision;
+  caret-color: rgba(255, 255, 255, 1);
+  text-decoration: none;
+  letter-spacing: 0px;
+  font-family: "sourcesanspro";
+  font-style: normal;
+  font-weight: 400;
+  display: flex;
+  white-space: break-spaces;
+  align-items: flex-start;
+}
+
+.calc-sidebar-item--pre-hardmode {
+  left: 61px;
+  top: 180px;
+  width: 296px;
+  height: 55px;
+  text-align: center;
+}
+
+.calc-sidebar-item--hardmode {
+  left: 99px;
+  top: 360px;
+  width: 225px;
+  height: 63px;
+  text-align: left;
+}
+
+.calc-sidebar-item--post-moonlord {
+  left: 92px;
+  top: 580px;
+  width: 230px;
+  height: 63px;
+  text-align: left;
+}
+
+/* tekst: Podaj ilość Obrażeń */
+.damage-input-label {
+  position: absolute;
+  left: 459px;
+  top: 400px;
+  width: 501px;
+  height: 78px;
+}
+
+.damage-input-label .root-0 {
+  display: flex;
+  white-space: break-spaces;
+  align-items: flex-start;
+}
+
+.damage-input-label .root-0-paragraph-set-0 {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: inherit;
+  min-width: 100%;
+  margin-right: 1px;
+  vertical-align: top;
+}
+
+.damage-input-label .root-0-paragraph-set-0-paragraph-0 {
+  font-size: 0;
+  line-height: 1.2;
+  margin: 0;
+  text-align: left;
+}
+
+.damage-input-label .root-0-paragraph-set-0-paragraph-0-text-0 {
+  color: rgba(255, 255, 255, 1);
+  text-transform: uppercase;
+  line-break: auto;
+  overflow-wrap: initial;
+  white-space: break-spaces;
+  font-size: 48px;
+  text-rendering: geometricPrecision;
+  caret-color: rgba(255, 255, 255, 1);
+  text-decoration: none;
+  letter-spacing: 0px;
+  font-family: "sourcesanspro";
+  font-style: normal;
+  font-weight: 400;
+}
+
+/* pole pod ilość obrażeń */
+.damage-input-box {
+  position: absolute;
+  left: 459px;
+  top: 601px;
+  width: 501px;
+  height: 78px;
+  background: #cc2626FF;
+  opacity: 0.7;
+}
+
+/* tekst: Podaj ilość armora */
+.armor-input-label {
+  position: absolute;
+  left: 1088px;
+  top: 400px;
+  width: 491px;
+  height: 83px;
+}
+
+.armor-input-label .root-0 {
+  display: flex;
+  white-space: break-spaces;
+  align-items: flex-start;
+}
+
+.armor-input-label .root-0-paragraph-set-0 {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: inherit;
+  min-width: 100%;
+  margin-right: 1px;
+  vertical-align: top;
+}
+
+.armor-input-label .root-0-paragraph-set-0-paragraph-0 {
+  font-size: 0;
+  line-height: 1.2;
+  margin: 0;
+  text-align: left;
+}
+
+.armor-input-label .root-0-paragraph-set-0-paragraph-0-text-0 {
+  color: rgba(255, 255, 255, 1);
+  text-transform: capitalize;
+  line-break: auto;
+  overflow-wrap: initial;
+  white-space: break-spaces;
+  font-size: 48px;
+  text-rendering: geometricPrecision;
+  caret-color: rgba(255, 255, 255, 1);
+  text-decoration: none;
+  letter-spacing: 0px;
+  font-family: "sourcesanspro";
+  font-style: normal;
+  font-weight: 400;
+}
+
+/* pole pod armor */
+.armor-input-box {
+  position: absolute;
+  left: 1088px;
+  top: 599px;
+  width: 491px;
+  height: 78px;
+  background: #cc2626FF;
+}
+
+/* tekst: Zadane obrażenia */
+.result-label {
+  position: absolute;
+  left: 459px;
+  top: 680px;
+  width: 485px;
+  height: 77px;
+}
+
+.result-label .root-0 {
+  display: flex;
+  white-space: break-spaces;
+  align-items: flex-start;
+}
+
+.result-label .root-0-paragraph-set-0 {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: inherit;
+  min-width: 100%;
+  margin-right: 1px;
+  vertical-align: top;
+}
+
+.result-label .root-0-paragraph-set-0-paragraph-0 {
+  font-size: 0;
+  line-height: 1.2;
+  margin: 0;
+  text-align: left;
+}
+
+.result-label .root-0-paragraph-set-0-paragraph-0-text-0 {
+  color: rgba(255, 255, 255, 1);
+  text-transform: capitalize;
+  line-break: auto;
+  overflow-wrap: initial;
+  white-space: break-spaces;
+  font-size: 48px;
+  text-rendering: geometricPrecision;
+  caret-color: rgba(255, 255, 255, 1);
+  text-decoration: none;
+  letter-spacing: 0px;
+  font-family: "sourcesanspro";
+  font-style: normal;
+  font-weight: 400;
+}
+
+/* pole na wynik */
+.result-box {
+  position: absolute;
+  left: 454px;
+  top: 851px;
+  width: 491px;
+  height: 78px;
+  background: #cc2626FF;
+  opacity: 0.7;
+}

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <title>Calamiti – Damage Calculator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <section class="damage-calc-screen">
+    <div class="damage-calc-background"></div>
+
+    <!-- lewy panel -->
+    <aside class="calc-sidebar-bg">
+      <div class="calc-sidebar-button calc-sidebar-button--pre-hardmode"></div>
+      <div class="calc-sidebar-button calc-sidebar-button--hardmode"></div>
+      <div class="calc-sidebar-button calc-sidebar-button--post-moonlord"></div>
+
+      <div class="calc-sidebar-item calc-sidebar-item--pre-hardmode">
+        Pre-hardmode
+      </div>
+      <div class="calc-sidebar-item calc-sidebar-item--hardmode">
+        Hardmode
+      </div>
+      <div class="calc-sidebar-item calc-sidebar-item--post-moonlord">
+        Post-Moonlord
+      </div>
+    </aside>
+
+    <!-- tytuł -->
+    <header class="damage-calc-title">
+      <div class="root-0">
+        <div class="root-0-paragraph-set-0">
+          <p class="root-0-paragraph-set-0-paragraph-0">
+            <span class="root-0-paragraph-set-0-paragraph-0-text-0">
+              CALAMITI DAMAGE CALCULATOR
+            </span>
+          </p>
+        </div>
+      </div>
+    </header>
+
+    <!-- przycisk powrotu na MAIN -->
+    <div class="main-site-button-bg"></div>
+    <a href="main.html" class="main-site-button">
+      <div class="root-0">
+        <div class="root-0-paragraph-set-0">
+          <p class="root-0-paragraph-set-0-paragraph-0">
+            <span class="root-0-paragraph-set-0-paragraph-0-text-0">
+              MAIN SITE
+            </span>
+          </p>
+        </div>
+      </div>
+    </a>
+
+    <!-- Podaj ilość obrażeń -->
+    <div class="damage-input-label">
+      <div class="root-0">
+        <div class="root-0-paragraph-set-0">
+          <p class="root-0-paragraph-set-0-paragraph-0">
+            <span class="root-0-paragraph-set-0-paragraph-0-text-0">
+              Podaj ilość obrażeń:
+            </span>
+          </p>
+        </div>
+      </div>
+    </div>
+    <div class="damage-input-box">
+      <input
+        type="number"
+        class="damage-input-field"
+        placeholder="np. 150"
+        style="width: 100%; height: 100%; border: none; background: transparent; color: #fff; font-size: 32px; padding: 10px;"
+      />
+    </div>
+
+    <!-- Podaj ilość armora -->
+    <div class="armor-input-label">
+      <div class="root-0">
+        <div class="root-0-paragraph-set-0">
+          <p class="root-0-paragraph-set-0-paragraph-0">
+            <span class="root-0-paragraph-set-0-paragraph-0-text-0">
+              Podaj ilość armora:
+            </span>
+          </p>
+        </div>
+      </div>
+    </div>
+    <div class="armor-input-box">
+      <input
+        type="number"
+        class="armor-input-field"
+        placeholder="np. 50"
+        style="width: 100%; height: 100%; border: none; background: transparent; color: #fff; font-size: 32px; padding: 10px;"
+      />
+    </div>
+
+    <!-- Zadane obrażenia (wynik) -->
+    <div class="result-label">
+      <div class="root-0">
+        <div class="root-0-paragraph-set-0">
+          <p class="root-0-paragraph-set-0-paragraph-0">
+            <span class="root-0-paragraph-set-0-paragraph-0-text-0">
+              Zadane obrażenia:
+            </span>
+          </p>
+        </div>
+      </div>
+    </div>
+    <div class="result-box">
+      <span
+        class="result-value"
+        style="display: inline-block; width: 100%; height: 100%; color: #fff; font-size: 32px; padding: 10px;"
+      >
+        0
+      </span>
+    </div>
+
+  </section>
+
+  <!-- skrypt NA KOŃCU -->
+  <script src="calc.js"></script>
+</body>
+</html>
